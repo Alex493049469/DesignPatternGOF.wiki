@@ -1,4 +1,4 @@
-Информация о паттернах GOF!  
+Описание паттернов GOF 
 ***
 
-1. [Фасад](https://github.com/Alex493049469/DesignPatternGOF/wiki/Facade)
+* [Фасад](https://github.com/Alex493049469/DesignPatternGOF/wiki/Facade)
