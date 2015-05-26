@@ -1,1 +1,1 @@
-Welcome to the DesignPatternGOF wiki!
+Информация о паттернах GOF!
